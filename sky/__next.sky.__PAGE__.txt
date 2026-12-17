@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:I[44343,["65587","static/chunks/65587-9b70b5477e36b1ec.js","48401","static/chunks/48401-0b98adfc96890a42.js","80772","static/chunks/app/sky/page-331c21d9e0eba386.js"],"StarMapExplorer"]
+2:I[69468,["41355","static/chunks/9fb599d8-1c21a37495141756.js","83329","static/chunks/83329-c18cf44bdb3b250f.js","24583","static/chunks/24583-666fa36d7eb7956c.js","80772","static/chunks/app/sky/page-475e87ceacf8b4a1.js"],"StarMapExplorer"]
 3:I[30887,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-:HL["/_next/static/css/37a64ef885ef6676.css","style"]
-0:{"buildId":"9uXBAvqweIVJAr2x38dr0","rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/37a64ef885ef6676.css","precedence":"next"}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+:HL["/_next/static/css/ee2832e6b9174dd5.css","style"]
+0:{"buildId":"b0Fg6W8hjyz3ZifCKI_FA","rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ee2832e6b9174dd5.css","precedence":"next"}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
 5:null
