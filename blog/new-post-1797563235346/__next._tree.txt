@@ -8,6 +8,6 @@
 :HL["/_next/static/css/3554c17e19c865bb.css","style"]
 :HL["/_next/static/css/e5c3169a9eee0421.css","style"]
 :HL["/_next/static/css/f38ddd3a8456c98b.css","style"]
-:HL["/_next/static/css/75fc7e897e52fce5.css","style"]
+:HL["/_next/static/css/91614d46aa0aad06.css","style"]
 :HL["/images/uploads/823128c5-fb66-4a39-924b-595a7181be9e.webp","image"]
-0:{"buildId":"bkyGd0Ou94V7NBqr13z4M","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"blog","paramType":null,"paramKey":"blog","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"new-post-1797563235346","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"ssDTvQSzSNj4E5DGXdzsm","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"blog","paramType":null,"paramKey":"blog","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"new-post-1797563235346","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
