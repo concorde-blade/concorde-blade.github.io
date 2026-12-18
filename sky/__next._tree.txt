@@ -9,4 +9,4 @@
 :HL["/_next/static/css/e5c3169a9eee0421.css","style"]
 :HL["/_next/static/css/f38ddd3a8456c98b.css","style"]
 :HL["/_next/static/css/ee2832e6b9174dd5.css","style"]
-0:{"buildId":"b0Fg6W8hjyz3ZifCKI_FA","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"sky","paramType":null,"paramKey":"sky","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"EttBPKDbDEQvipVIFHBtI","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"sky","paramType":null,"paramKey":"sky","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
