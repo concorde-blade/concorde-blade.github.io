@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke="#5181a1" stroke-width="1.1" opacity=".58">
+  <g stroke-dasharray="5 6" opacity=".8">
+    <path d="M0 180H360M180 0V360M20 20l320 320M20 340 340 20"/>
+    <circle cx="180" cy="180" r="153"/>
+  </g>
+  <circle cx="180" cy="180" r="135"/><circle cx="180" cy="180" r="95.46"/>
+  <path d="M180 45 315 180 180 315 45 180Zm-95.46 39.54h190.92v190.92H84.54zm95.46-39.54L63.086 247.5h233.828Z"/>
+  <g fill="#5387a8" stroke="none">
+    <circle cx="180" cy="45" r="3.5"/><circle cx="63.086" cy="247.5" r="3.5"/><circle cx="296.914" cy="247.5" r="3.5"/>
+    <circle cx="180" cy="180" r="3"/><circle cx="45" cy="180" r="2.7"/><circle cx="315" cy="180" r="2.7"/>
+  </g>
+</svg>
